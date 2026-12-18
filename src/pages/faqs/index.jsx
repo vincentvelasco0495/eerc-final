@@ -1,15 +1,17 @@
-import { CONFIG } from 'src/global-config';
+import { SiteMeta } from 'src/components/seo/site-meta';
 
 import { FaqsView } from 'src/sections/faqs/view';
 
 // ----------------------------------------------------------------------
 
-const metadata = { title: `Faqs - ${CONFIG.appName}` };
-
 export default function Page() {
   return (
     <>
-      <title>{metadata.title}</title>
+      <SiteMeta
+        title="FAQs | Esplana Engineering Review Center"
+        description="Answers about Esplana Engineering Review Center programs, enrollment, and civil engineering board review."
+        path="/faqs"
+      />
 
       <FaqsView />
     </>

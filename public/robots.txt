@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /auth
+Disallow: /dashboard
+Disallow: /enrollment
+Disallow: /content-management
+Disallow: /payment-history
+Disallow: /course-curriculum
+Disallow: /gradebook
+Disallow: /student-quizzes
+
+Sitemap: https://eerclearningcenter.com/sitemap.xml
