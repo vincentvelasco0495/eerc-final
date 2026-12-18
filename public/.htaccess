@@ -9,6 +9,10 @@
 
 RewriteEngine On
 
+# One site address. www calls the API from a different origin and the browser blocks it.
+RewriteCond %{HTTP_HOST} ^www\.eerclearningcenter\.com$ [NC]
+RewriteRule ^ https://eerclearningcenter.com%{REQUEST_URI} [R=301,L]
+
 # Missing scripts must not fall through to index.html. A 200 HTML body is cached
 # as JavaScript and surfaces as "Failed to fetch dynamically imported module".
 RewriteCond %{REQUEST_FILENAME} !-f
